@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes logoMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-logoMarquee {
+  animation: logoMarquee 20s linear infinite;
+  display: inline-flex;
+  white-space: nowrap;
+}
+
+@keyframes cardFloat {
+  0%, 100% { transform: translateY(0) rotate(var(--angle, 0deg)); }
+  50% { transform: translateY(-10px) rotate(var(--angle, 0deg)); }
+}
+.animate-cardFloat {
+  animation: cardFloat 6s ease-in-out infinite;
+}
+
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
